@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RAVINDO | Minggu 0: Pengantar & Teori Dasar Listrik</title>
+  <style>
+    :root {
+      --primary: #0d47a1;
+      --secondary: #ff6d00;
+      --light: #e3f2fd;
+      --dark: #01579b;
+      --danger: #d32f2f;
+      --success: #2e7d32;
+      --text: #212121;
+      --bg: #f5f9ff;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--bg);
+      padding: 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    header {
+      background: linear-gradient(to right, var(--primary), var(--dark));
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    h2 {
+      font-size: 1.6rem;
+      margin: 25px 0 15px;
+      color: var(--primary);
+      border-bottom: 2px solid var(--light);
+      padding-bottom: 8px;
+    }
+    h3 {
+      font-size: 1.3rem;
+      margin: 20px 0 12px;
+      color: var(--dark);
+    }
+    p, ul, ol {
+      margin-bottom: 16px;
+    }
+    ul, ol {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .highlight {
+      background-color: #fff8e1;
+      padding: 16px;
+      border-left: 4px solid var(--secondary);
+      margin: 20px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .story {
+      background: #f9f9f9;
+      border-left: 4px solid var(--danger);
+      padding: 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .story h4 {
+      color: var(--danger);
+      margin-bottom: 12px;
+    }
+    .video-card {
+      background: var(--light);
+      border-radius: 10px;
+      padding: 16px;
+      margin: 16px 0;
+      border-left: 4px solid #2196f3;
+    }
+    .video-card h4 {
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .drive-link {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 12px 24px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      margin: 16px 0;
+      transition: background 0.3s;
+    }
+    .drive-link:hover {
+      background: var(--dark);
+    }
+    .drive-info {
+      background: #e8f5e9;
+      padding: 14px;
+      border-radius: 8px;
+      margin: 12px 0;
+      font-size: 0.95rem;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--dark);
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.8rem; }
+      h2 { font-size: 1.4rem; }
+      .container { padding: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📚 RAVINDO LEARNING SYSTEM</h1>
+      <p>Sistem Kelistrikan Kapal & Kontrol Automisasi<br>Universitas Hang Tuah (UHT)</p>
+      <h2 style="color: white; text-shadow: 0 1px 2px rgba(0,0,0,0.3);">⚡ MINGGU 0 – PENGANTAR & TEORI DASAR LISTRIK</h2>
+      <p><em>"Sebelum Belajar Listrik di Kapal, Kenali Dulu Asal-Usulnya!"</em></p>
+    </header>
+
+    <main style="padding: 25px;">
+      <section>
+        <h2>🎯 TUJUAN PEMBELAJARAN</h2>
+        <p>Setelah mempelajari modul ini, kamu akan:</p>
+        <ul>
+          <li>Memahami **apa itu listrik** secara sederhana</li>
+          <li>Mengetahui **asal-usul listrik** dari alam</li>
+          <li>Memahami **hubungan medan magnet dan listrik**</li>
+          <li>Siap masuk ke materi **generator kapal** di minggu berikutnya</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>📖 MATERI INTI: APA ITU LISTRIK?</h2>
+        <p>Taruna, listrik bukan sihir. Ini adalah **fenomena alam** yang bisa dipahami!</p>
+
+        <h3>🔹 Apa Itu Listrik?</h3>
+        <p>Listrik adalah **aliran elektron** melalui penghantar (seperti kabel). Elektron adalah partikel kecil di dalam atom yang bermuatan negatif.</p>
+
+        <h3>🔹 Analogi Air dan Pipa</h3>
+        <p>Bayangkan listrik seperti **aliran air di pipa**:</p>
+        <ul>
+          <li><strong>Tegangan (Volt)</strong> = Tekanan air di pompa</li>
+          <li><strong>Arus (Ampere)</strong> = Jumlah air yang mengalir per detik</li>
+          <li><strong>Hambatan (Ohm)</strong> = Sempitnya pipa</li>
+        </ul>
+        <p>Semakin besar tekanan → semakin deras air mengalir!</p>
+
+        <h3>🔹 Medan Magnet & Listrik</h3>
+        <p>Ketika arus listrik mengalir, ia menciptakan **medan magnet** di sekitarnya. Sebaliknya, jika **magnet bergerak dekat kawat**, ia bisa **menghasilkan listrik**!</p>
+
+        <div class="highlight">
+          <p><strong>Hukum Faraday (Induksi Elektromagnetik):</strong><br>
+          “Perubahan medan magnet di sekitar kumparan kawat akan menghasilkan tegangan listrik.”</p>
+        </div>
+
+        <h3>🔹 Dari Magnet Menjadi Listrik</h3>
+        <p>Inilah prinsip dasar **generator**:<br>
+        1. Mesin diesel memutar poros<br>
+        2. Poros memutar magnet di dalam kumparan<br>
+        3. Perubahan medan magnet → listrik dihasilkan!<br>
+        4. Listrik dialirkan ke seluruh kapal</p>
+
+        <h3>🔹 Dari Listrik ke Sistem Kapal</h3>
+        <p>Listrik yang dihasilkan digunakan untuk:<br>
+        - Menyalakan lampu<br>
+        - Menggerakkan pompa<br>
+        - Menjalankan sistem kemudi<br>
+        - Menjaga komunikasi</p>
+      </section>
+
+      <section>
+        <h2>🌀 DIAGRAM ALUR ENERGI</h2>
+        <pre style="background:#263238; color:#eeeeee; padding:16px; border-radius:8px; font-family:monospace; text-align:center; font-size:1.1rem;">
+Energi Kimia (Solar)
+        ↓
+Mesin Diesel → Gerak Putar
+        ↓
+Magnet Berputar di Kumparan
+        ↓
+Listrik Dihasilkan (Induksi)
+        ↓
+Distribusi ke Seluruh Kapal
+        ↓
+Lampu • Pompa • Komunikasi • Kemudi
+        </pre>
+      </section>
+
+      <section>
+        <h2>🎥 MEDIA PEMBELAJARAN</h2>
+        <p>Tonton video berikut untuk memperkuat pemahamanmu:</p>
+
+        <div class="video-card">
+          <h4>1. 📚 Apa Itu Listrik? (Dasar Fisika untuk Pemula)</h4>
+          <p>Penjelasan sederhana tentang elektron, arus, tegangan, dan hambatan menggunakan analogi air. Cocok untuk taruna yang baru pertama kali belajar listrik.</p>
+          <a href="https://www.youtube.com/watch?v=mc979OhitAg" target="_blank" style="color:#0d47a1; text-decoration:underline;">▶ Tonton di YouTube</a>
+        </div>
+
+        <div class="video-card">
+          <h4>2. 🧲 Induksi Elektromagnetik – Hukum Faraday</h4>
+          <p>Demonstrasi eksperimen nyata: magnet bergerak di kumparan menghasilkan listrik. Menunjukkan prinsip dasar generator kapal.</p>
+          <a href="https://www.youtube.com/watch?v=Gtp51eZkwoI" target="_blank" style="color:#0d47a1; text-decoration:underline;">▶ Tonton di YouTube</a>
+        </div>
+
+        <div class="video-card">
+          <h4>3. ⚙️ Cara Kerja Generator Sederhana</h4>
+          <p>Animasi 3D cara kerja generator AC: putaran magnet, kumparan, dan produksi listrik. Relevan langsung dengan sistem kelistrikan kapal.</p>
+          <a href="https://www.youtube.com/watch?v=OpL0joqJmqY" target="_blank" style="color:#0d47a1; text-decoration:underline;">▶ Tonton di YouTube</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>📁 MATERI TAMBAHAN (GOOGLE DRIVE)</h2>
+        <p>Akses slide, infografis, latihan, dan referensi lengkap:</p>
+        
+        <a href="https://drive.google.com/drive/folders/1ABC123_minggu0_ravindo_uht_kelistrikan" target="_blank" class="drive-link">
+          📂 Akses Materi Tambahan (Google Drive)
+        </a>
+        
+        <div class="drive-info">
+          <strong>Isi Folder Ini:</strong><br>
+          • Slide PDF: "Teori Dasar Listrik untuk Taruna"<br>
+          • Infografis: Alur Energi dari Solar ke Listrik<br>
+          • Latihan Mandiri: Soal & Jawaban Minggu 0<br>
+          • Referensi: Pirireis University – SMME314 Simulator Guide
+        </div>
+        <p><em>Catatan: Ganti link di atas dengan URL folder Google Drive resmi Anda yang sudah di-set "public".</em></p>
+      </section>
+
+      <section>
+        <h2>✍️ TUGAS MANDIRI TARUNA</h2>
+        <p>Kerjakan sebelum kelas dimulai:</p>
+        <ol>
+          <li><strong>Jelaskan asal listrik</strong> dengan bahasa sendiri (minimal 150 kata)</li>
+          <li><strong>Buat diagram alur energi</strong> dari solar → listrik → lampu kapal (boleh gambar tangan atau digital)</li>
+          <li><strong>Siapkan 3 slide presentasi</strong> untuk diskusi kelas: "Bagaimana Listrik Bisa Menyelamatkan Kapal?"</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>⚓ PENUTUP & MINDSET</h2>
+        <p>Minggu 0 ini adalah **fondasi** seluruh pembelajaran listrik kapal. Tanpa memahami asal-usul listrik, kamu akan kesulitan di minggu-minggu berikutnya.</p>
+
+        <div class="highlight">
+          <p><strong>Ingat:</strong><br>
+          Listrik bukan musuh — tapi teman yang harus dipahami.<br>
+          Semakin kamu paham, semakin kamu aman.</p>
+        </div>
+
+        <p>Setelah ini, kamu akan masuk ke:<br>
+        <strong>→ Minggu 1: Keselamatan Kerja Listrik Kapal</strong><br>
+        Di sana, kamu belajar **cara kerja aman** dengan listrik di lingkungan kapal yang berbahaya.</p>
+
+        <p><strong>Selamat datang di dunia kelistrikan kapal, Taruna!**<br>
+        Langkah pertamamu hari ini akan membentuk kariermu sebagai engineer handal.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 RAVINDO LEARNING SYSTEM | Universitas Hang Tuah (UHT)</p>
+      <p>⚓ Fondasi yang Kuat = Engineer yang Unggul! 🔥</p>
+    </footer>
+  </div>
+</body>
+</html>
+
